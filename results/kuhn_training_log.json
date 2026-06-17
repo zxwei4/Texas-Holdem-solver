@@ -1,0 +1,806 @@
+[
+  {
+    "iteration": 1,
+    "avg_game_value_player0": 0.08333333333333333
+  },
+  {
+    "iteration": 25,
+    "avg_game_value_player0": -0.057320702956813886
+  },
+  {
+    "iteration": 50,
+    "avg_game_value_player0": -0.05706451960482075
+  },
+  {
+    "iteration": 75,
+    "avg_game_value_player0": -0.0687039122140248
+  },
+  {
+    "iteration": 100,
+    "avg_game_value_player0": -0.057764107514024075
+  },
+  {
+    "iteration": 125,
+    "avg_game_value_player0": -0.07180733126225051
+  },
+  {
+    "iteration": 150,
+    "avg_game_value_player0": -0.07234883110140262
+  },
+  {
+    "iteration": 175,
+    "avg_game_value_player0": -0.0581556324406706
+  },
+  {
+    "iteration": 200,
+    "avg_game_value_player0": -0.07028309559646023
+  },
+  {
+    "iteration": 225,
+    "avg_game_value_player0": -0.059908878365541006
+  },
+  {
+    "iteration": 250,
+    "avg_game_value_player0": -0.06997001499569587
+  },
+  {
+    "iteration": 275,
+    "avg_game_value_player0": -0.05768117962499825
+  },
+  {
+    "iteration": 300,
+    "avg_game_value_player0": -0.06601680133304724
+  },
+  {
+    "iteration": 325,
+    "avg_game_value_player0": -0.05941802200514325
+  },
+  {
+    "iteration": 350,
+    "avg_game_value_player0": -0.06582920812778514
+  },
+  {
+    "iteration": 375,
+    "avg_game_value_player0": -0.06298885785947224
+  },
+  {
+    "iteration": 400,
+    "avg_game_value_player0": -0.05838010218119957
+  },
+  {
+    "iteration": 425,
+    "avg_game_value_player0": -0.06349860222769589
+  },
+  {
+    "iteration": 450,
+    "avg_game_value_player0": -0.06319714096572167
+  },
+  {
+    "iteration": 475,
+    "avg_game_value_player0": -0.058634307326041135
+  },
+  {
+    "iteration": 500,
+    "avg_game_value_player0": -0.06568263903535772
+  },
+  {
+    "iteration": 525,
+    "avg_game_value_player0": -0.05992000858982137
+  },
+  {
+    "iteration": 550,
+    "avg_game_value_player0": -0.056369391872300764
+  },
+  {
+    "iteration": 575,
+    "avg_game_value_player0": -0.0639629482757235
+  },
+  {
+    "iteration": 600,
+    "avg_game_value_player0": -0.06190037472703587
+  },
+  {
+    "iteration": 625,
+    "avg_game_value_player0": -0.058068770517297835
+  },
+  {
+    "iteration": 650,
+    "avg_game_value_player0": -0.06510596600042673
+  },
+  {
+    "iteration": 675,
+    "avg_game_value_player0": -0.06203498778656004
+  },
+  {
+    "iteration": 700,
+    "avg_game_value_player0": -0.05831432934791813
+  },
+  {
+    "iteration": 725,
+    "avg_game_value_player0": -0.056991604521227576
+  },
+  {
+    "iteration": 750,
+    "avg_game_value_player0": -0.06410059436290115
+  },
+  {
+    "iteration": 775,
+    "avg_game_value_player0": -0.06115307865788642
+  },
+  {
+    "iteration": 800,
+    "avg_game_value_player0": -0.056494039718355094
+  },
+  {
+    "iteration": 825,
+    "avg_game_value_player0": -0.0634896639352723
+  },
+  {
+    "iteration": 850,
+    "avg_game_value_player0": -0.06157899406968057
+  },
+  {
+    "iteration": 875,
+    "avg_game_value_player0": -0.05898169829753373
+  },
+  {
+    "iteration": 900,
+    "avg_game_value_player0": -0.057304732035876584
+  },
+  {
+    "iteration": 925,
+    "avg_game_value_player0": -0.05948531152376239
+  },
+  {
+    "iteration": 950,
+    "avg_game_value_player0": -0.06382959867363298
+  },
+  {
+    "iteration": 975,
+    "avg_game_value_player0": -0.05905543122307072
+  },
+  {
+    "iteration": 1000,
+    "avg_game_value_player0": -0.057119938546818544
+  },
+  {
+    "iteration": 1025,
+    "avg_game_value_player0": -0.06257973626328799
+  },
+  {
+    "iteration": 1050,
+    "avg_game_value_player0": -0.06216778154132195
+  },
+  {
+    "iteration": 1075,
+    "avg_game_value_player0": -0.059248244667321266
+  },
+  {
+    "iteration": 1100,
+    "avg_game_value_player0": -0.05709369756034876
+  },
+  {
+    "iteration": 1125,
+    "avg_game_value_player0": -0.05708790935096239
+  },
+  {
+    "iteration": 1150,
+    "avg_game_value_player0": -0.061910962368664495
+  },
+  {
+    "iteration": 1175,
+    "avg_game_value_player0": -0.062121018048134725
+  },
+  {
+    "iteration": 1200,
+    "avg_game_value_player0": -0.05741018155449658
+  },
+  {
+    "iteration": 1225,
+    "avg_game_value_player0": -0.05749821127277086
+  },
+  {
+    "iteration": 1250,
+    "avg_game_value_player0": -0.062252781628979105
+  },
+  {
+    "iteration": 1275,
+    "avg_game_value_player0": -0.06142519914755935
+  },
+  {
+    "iteration": 1300,
+    "avg_game_value_player0": -0.05927441959534488
+  },
+  {
+    "iteration": 1325,
+    "avg_game_value_player0": -0.05775587228864159
+  },
+  {
+    "iteration": 1350,
+    "avg_game_value_player0": -0.05669661046768523
+  },
+  {
+    "iteration": 1375,
+    "avg_game_value_player0": -0.0596287354074199
+  },
+  {
+    "iteration": 1400,
+    "avg_game_value_player0": -0.06254050105027927
+  },
+  {
+    "iteration": 1425,
+    "avg_game_value_player0": -0.05980215269662983
+  },
+  {
+    "iteration": 1450,
+    "avg_game_value_player0": -0.056195306481372956
+  },
+  {
+    "iteration": 1475,
+    "avg_game_value_player0": -0.059040378416248845
+  },
+  {
+    "iteration": 1500,
+    "avg_game_value_player0": -0.061944236663353025
+  },
+  {
+    "iteration": 1525,
+    "avg_game_value_player0": -0.06031955844338096
+  },
+  {
+    "iteration": 1550,
+    "avg_game_value_player0": -0.0586371490807905
+  },
+  {
+    "iteration": 1575,
+    "avg_game_value_player0": -0.057437154426974536
+  },
+  {
+    "iteration": 1600,
+    "avg_game_value_player0": -0.056549000747395856
+  },
+  {
+    "iteration": 1625,
+    "avg_game_value_player0": -0.058844788141833845
+  },
+  {
+    "iteration": 1650,
+    "avg_game_value_player0": -0.06153152767808668
+  },
+  {
+    "iteration": 1675,
+    "avg_game_value_player0": -0.060653878507319924
+  },
+  {
+    "iteration": 1700,
+    "avg_game_value_player0": -0.05741956942528905
+  },
+  {
+    "iteration": 1725,
+    "avg_game_value_player0": -0.057025428386783025
+  },
+  {
+    "iteration": 1750,
+    "avg_game_value_player0": -0.05996237980826093
+  },
+  {
+    "iteration": 1775,
+    "avg_game_value_player0": -0.06170914462093685
+  },
+  {
+    "iteration": 1800,
+    "avg_game_value_player0": -0.059969605265428806
+  },
+  {
+    "iteration": 1825,
+    "avg_game_value_player0": -0.05841812645049843
+  },
+  {
+    "iteration": 1850,
+    "avg_game_value_player0": -0.05714512562902153
+  },
+  {
+    "iteration": 1875,
+    "avg_game_value_player0": -0.056381061518239274
+  },
+  {
+    "iteration": 1900,
+    "avg_game_value_player0": -0.05828506115228739
+  },
+  {
+    "iteration": 1925,
+    "avg_game_value_player0": -0.060991828314344944
+  },
+  {
+    "iteration": 1950,
+    "avg_game_value_player0": -0.06100452299038122
+  },
+  {
+    "iteration": 1975,
+    "avg_game_value_player0": -0.05773599621010924
+  },
+  {
+    "iteration": 2000,
+    "avg_game_value_player0": -0.056336178418089064
+  },
+  {
+    "iteration": 2025,
+    "avg_game_value_player0": -0.05836626127494805
+  },
+  {
+    "iteration": 2050,
+    "avg_game_value_player0": -0.06098453760597312
+  },
+  {
+    "iteration": 2075,
+    "avg_game_value_player0": -0.060253331668201536
+  },
+  {
+    "iteration": 2100,
+    "avg_game_value_player0": -0.05889763025505373
+  },
+  {
+    "iteration": 2125,
+    "avg_game_value_player0": -0.05793241706848834
+  },
+  {
+    "iteration": 2150,
+    "avg_game_value_player0": -0.057206468678191034
+  },
+  {
+    "iteration": 2175,
+    "avg_game_value_player0": -0.05658218348408166
+  },
+  {
+    "iteration": 2200,
+    "avg_game_value_player0": -0.05815696951898381
+  },
+  {
+    "iteration": 2225,
+    "avg_game_value_player0": -0.06058127200033592
+  },
+  {
+    "iteration": 2250,
+    "avg_game_value_player0": -0.06084985359719009
+  },
+  {
+    "iteration": 2275,
+    "avg_game_value_player0": -0.05818736716625632
+  },
+  {
+    "iteration": 2300,
+    "avg_game_value_player0": -0.056400532400308186
+  },
+  {
+    "iteration": 2325,
+    "avg_game_value_player0": -0.057260774085917225
+  },
+  {
+    "iteration": 2350,
+    "avg_game_value_player0": -0.06015165501774121
+  },
+  {
+    "iteration": 2375,
+    "avg_game_value_player0": -0.060580345848781955
+  },
+  {
+    "iteration": 2400,
+    "avg_game_value_player0": -0.0592943309941417
+  },
+  {
+    "iteration": 2425,
+    "avg_game_value_player0": -0.0581704427773565
+  },
+  {
+    "iteration": 2450,
+    "avg_game_value_player0": -0.057288178647361965
+  },
+  {
+    "iteration": 2475,
+    "avg_game_value_player0": -0.05661363816983512
+  },
+  {
+    "iteration": 2500,
+    "avg_game_value_player0": -0.05664080578872256
+  },
+  {
+    "iteration": 2525,
+    "avg_game_value_player0": -0.05886320977349077
+  },
+  {
+    "iteration": 2550,
+    "avg_game_value_player0": -0.06040267390434779
+  },
+  {
+    "iteration": 2575,
+    "avg_game_value_player0": -0.06020925385344009
+  },
+  {
+    "iteration": 2600,
+    "avg_game_value_player0": -0.05786941678322975
+  },
+  {
+    "iteration": 2625,
+    "avg_game_value_player0": -0.05674943926503477
+  },
+  {
+    "iteration": 2650,
+    "avg_game_value_player0": -0.056930909348409095
+  },
+  {
+    "iteration": 2675,
+    "avg_game_value_player0": -0.05922316386278039
+  },
+  {
+    "iteration": 2700,
+    "avg_game_value_player0": -0.06057197274924305
+  },
+  {
+    "iteration": 2725,
+    "avg_game_value_player0": -0.05968350498805155
+  },
+  {
+    "iteration": 2750,
+    "avg_game_value_player0": -0.05855684986747645
+  },
+  {
+    "iteration": 2775,
+    "avg_game_value_player0": -0.05770509134670776
+  },
+  {
+    "iteration": 2800,
+    "avg_game_value_player0": -0.056969300517537555
+  },
+  {
+    "iteration": 2825,
+    "avg_game_value_player0": -0.05646412026350867
+  },
+  {
+    "iteration": 2850,
+    "avg_game_value_player0": -0.05698129567513571
+  },
+  {
+    "iteration": 2875,
+    "avg_game_value_player0": -0.0591515872176697
+  },
+  {
+    "iteration": 2900,
+    "avg_game_value_player0": -0.06040851844292152
+  },
+  {
+    "iteration": 2925,
+    "avg_game_value_player0": -0.0598444363602352
+  },
+  {
+    "iteration": 2950,
+    "avg_game_value_player0": -0.05751148931647685
+  },
+  {
+    "iteration": 2975,
+    "avg_game_value_player0": -0.056143436774140826
+  },
+  {
+    "iteration": 3000,
+    "avg_game_value_player0": -0.05687633079763601
+  },
+  {
+    "iteration": 3025,
+    "avg_game_value_player0": -0.059183468954425764
+  },
+  {
+    "iteration": 3050,
+    "avg_game_value_player0": -0.06007458835832301
+  },
+  {
+    "iteration": 3075,
+    "avg_game_value_player0": -0.05930626752495139
+  },
+  {
+    "iteration": 3100,
+    "avg_game_value_player0": -0.05837648331949222
+  },
+  {
+    "iteration": 3125,
+    "avg_game_value_player0": -0.05769299997018457
+  },
+  {
+    "iteration": 3150,
+    "avg_game_value_player0": -0.05714276950224429
+  },
+  {
+    "iteration": 3175,
+    "avg_game_value_player0": -0.056701257506252815
+  },
+  {
+    "iteration": 3200,
+    "avg_game_value_player0": -0.05651306719641243
+  },
+  {
+    "iteration": 3225,
+    "avg_game_value_player0": -0.05791065311926165
+  },
+  {
+    "iteration": 3250,
+    "avg_game_value_player0": -0.05954543560544763
+  },
+  {
+    "iteration": 3275,
+    "avg_game_value_player0": -0.060146726000093985
+  },
+  {
+    "iteration": 3300,
+    "avg_game_value_player0": -0.05898699941856446
+  },
+  {
+    "iteration": 3325,
+    "avg_game_value_player0": -0.05709543758283465
+  },
+  {
+    "iteration": 3350,
+    "avg_game_value_player0": -0.05649460882759681
+  },
+  {
+    "iteration": 3375,
+    "avg_game_value_player0": -0.0569241336570187
+  },
+  {
+    "iteration": 3400,
+    "avg_game_value_player0": -0.0589448983500913
+  },
+  {
+    "iteration": 3425,
+    "avg_game_value_player0": -0.06000549501264133
+  },
+  {
+    "iteration": 3450,
+    "avg_game_value_player0": -0.0594017353612249
+  },
+  {
+    "iteration": 3475,
+    "avg_game_value_player0": -0.05845548250492116
+  },
+  {
+    "iteration": 3500,
+    "avg_game_value_player0": -0.05770775646903429
+  },
+  {
+    "iteration": 3525,
+    "avg_game_value_player0": -0.05706717059296985
+  },
+  {
+    "iteration": 3550,
+    "avg_game_value_player0": -0.056551049431972936
+  },
+  {
+    "iteration": 3575,
+    "avg_game_value_player0": -0.05625040847471822
+  },
+  {
+    "iteration": 3600,
+    "avg_game_value_player0": -0.05717945644929864
+  },
+  {
+    "iteration": 3625,
+    "avg_game_value_player0": -0.0588872597442409
+  },
+  {
+    "iteration": 3650,
+    "avg_game_value_player0": -0.05979504729106521
+  },
+  {
+    "iteration": 3675,
+    "avg_game_value_player0": -0.05953115413151893
+  },
+  {
+    "iteration": 3700,
+    "avg_game_value_player0": -0.05788565066484596
+  },
+  {
+    "iteration": 3725,
+    "avg_game_value_player0": -0.056584394267559644
+  },
+  {
+    "iteration": 3750,
+    "avg_game_value_player0": -0.05637765002376618
+  },
+  {
+    "iteration": 3775,
+    "avg_game_value_player0": -0.05728286745048123
+  },
+  {
+    "iteration": 3800,
+    "avg_game_value_player0": -0.05908718756445318
+  },
+  {
+    "iteration": 3825,
+    "avg_game_value_player0": -0.0597199039866223
+  },
+  {
+    "iteration": 3850,
+    "avg_game_value_player0": -0.059062772413155926
+  },
+  {
+    "iteration": 3875,
+    "avg_game_value_player0": -0.058273395474491486
+  },
+  {
+    "iteration": 3900,
+    "avg_game_value_player0": -0.057673273104725496
+  },
+  {
+    "iteration": 3925,
+    "avg_game_value_player0": -0.05716562160235021
+  },
+  {
+    "iteration": 3950,
+    "avg_game_value_player0": -0.056756805602881696
+  },
+  {
+    "iteration": 3975,
+    "avg_game_value_player0": -0.05639984456135414
+  },
+  {
+    "iteration": 4000,
+    "avg_game_value_player0": -0.0567122308130109
+  },
+  {
+    "iteration": 4025,
+    "avg_game_value_player0": -0.058194099203764164
+  },
+  {
+    "iteration": 4050,
+    "avg_game_value_player0": -0.059372906372304274
+  },
+  {
+    "iteration": 4075,
+    "avg_game_value_player0": -0.05969240786500512
+  },
+  {
+    "iteration": 4100,
+    "avg_game_value_player0": -0.05871352946903108
+  },
+  {
+    "iteration": 4125,
+    "avg_game_value_player0": -0.057000258767363615
+  },
+  {
+    "iteration": 4150,
+    "avg_game_value_player0": -0.056116068326651586
+  },
+  {
+    "iteration": 4175,
+    "avg_game_value_player0": -0.05645098259896804
+  },
+  {
+    "iteration": 4200,
+    "avg_game_value_player0": -0.05806835927539626
+  },
+  {
+    "iteration": 4225,
+    "avg_game_value_player0": -0.05929927560405665
+  },
+  {
+    "iteration": 4250,
+    "avg_game_value_player0": -0.05926987198224693
+  },
+  {
+    "iteration": 4275,
+    "avg_game_value_player0": -0.058592145129081064
+  },
+  {
+    "iteration": 4300,
+    "avg_game_value_player0": -0.057917383314257165
+  },
+  {
+    "iteration": 4325,
+    "avg_game_value_player0": -0.057402542185765175
+  },
+  {
+    "iteration": 4350,
+    "avg_game_value_player0": -0.05696398421903207
+  },
+  {
+    "iteration": 4375,
+    "avg_game_value_player0": -0.05661186430018498
+  },
+  {
+    "iteration": 4400,
+    "avg_game_value_player0": -0.05629020598029756
+  },
+  {
+    "iteration": 4425,
+    "avg_game_value_player0": -0.056666589877674416
+  },
+  {
+    "iteration": 4450,
+    "avg_game_value_player0": -0.0580197531668418
+  },
+  {
+    "iteration": 4475,
+    "avg_game_value_player0": -0.05903118410082479
+  },
+  {
+    "iteration": 4500,
+    "avg_game_value_player0": -0.05947326907164131
+  },
+  {
+    "iteration": 4525,
+    "avg_game_value_player0": -0.058796597444365946
+  },
+  {
+    "iteration": 4550,
+    "avg_game_value_player0": -0.057372755046183076
+  },
+  {
+    "iteration": 4575,
+    "avg_game_value_player0": -0.05653828107471113
+  },
+  {
+    "iteration": 4600,
+    "avg_game_value_player0": -0.05644729429683879
+  },
+  {
+    "iteration": 4625,
+    "avg_game_value_player0": -0.05695016762086398
+  },
+  {
+    "iteration": 4650,
+    "avg_game_value_player0": -0.05845076013601828
+  },
+  {
+    "iteration": 4675,
+    "avg_game_value_player0": -0.05933852185344889
+  },
+  {
+    "iteration": 4700,
+    "avg_game_value_player0": -0.05910343254890592
+  },
+  {
+    "iteration": 4725,
+    "avg_game_value_player0": -0.05842222005812868
+  },
+  {
+    "iteration": 4750,
+    "avg_game_value_player0": -0.05779291298076381
+  },
+  {
+    "iteration": 4775,
+    "avg_game_value_player0": -0.057288355560151175
+  },
+  {
+    "iteration": 4800,
+    "avg_game_value_player0": -0.056830532645066635
+  },
+  {
+    "iteration": 4825,
+    "avg_game_value_player0": -0.056471964907043516
+  },
+  {
+    "iteration": 4850,
+    "avg_game_value_player0": -0.05619194367108902
+  },
+  {
+    "iteration": 4875,
+    "avg_game_value_player0": -0.05661472557395476
+  },
+  {
+    "iteration": 4900,
+    "avg_game_value_player0": -0.057878415934885026
+  },
+  {
+    "iteration": 4925,
+    "avg_game_value_player0": -0.05886895433278715
+  },
+  {
+    "iteration": 4950,
+    "avg_game_value_player0": -0.05933580125574637
+  },
+  {
+    "iteration": 4975,
+    "avg_game_value_player0": -0.058860370956076095
+  },
+  {
+    "iteration": 5000,
+    "avg_game_value_player0": -0.057560961477588816
+  }
+]

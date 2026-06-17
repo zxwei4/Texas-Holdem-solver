@@ -1,0 +1,1468 @@
+{
+  "[Observer: 0][Private: 0][Round 1][Player: 0][Pot: 2][Money: 99 99][Round1: ][Round2: ]": {
+    "player": 0,
+    "action_probabilities": {
+      "Call": 0.878928,
+      "Raise": 0.121072
+    }
+  },
+  "[Observer: 1][Private: 1][Round 1][Player: 1][Pot: 2][Money: 99 99][Round1: 1][Round2: ]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.74757,
+      "Raise": 0.25243
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 2][Money: 99 99][Public: 2][Round1: 1 1][Round2: ]": {
+    "player": 0,
+    "action_probabilities": {
+      "Call": 0.959053,
+      "Raise": 0.040947
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 2][Money: 99 99][Public: 2][Round1: 1 1][Round2: 1]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.922739,
+      "Raise": 0.077261
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 6][Money: 99 95][Public: 2][Round1: 1 1][Round2: 1 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.995848,
+      "Call": 0.000494,
+      "Raise": 0.003658
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 2][Round1: 1 1][Round2: 1 2 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.989179,
+      "Call": 0.010821
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 6][Money: 95 99][Public: 2][Round1: 1 1][Round2: 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.989966,
+      "Call": 0.001115,
+      "Raise": 0.00892
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 2][Round1: 1 1][Round2: 2 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.982634,
+      "Call": 0.017366
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 2][Money: 99 99][Public: 3][Round1: 1 1][Round2: ]": {
+    "player": 0,
+    "action_probabilities": {
+      "Call": 0.959053,
+      "Raise": 0.040947
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 2][Money: 99 99][Public: 3][Round1: 1 1][Round2: 1]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.922739,
+      "Raise": 0.077261
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 6][Money: 99 95][Public: 3][Round1: 1 1][Round2: 1 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.995848,
+      "Call": 0.000494,
+      "Raise": 0.003658
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 3][Round1: 1 1][Round2: 1 2 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.989179,
+      "Call": 0.010821
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 6][Money: 95 99][Public: 3][Round1: 1 1][Round2: 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.989966,
+      "Call": 0.001115,
+      "Raise": 0.00892
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 3][Round1: 1 1][Round2: 2 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.982634,
+      "Call": 0.017366
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 2][Money: 99 99][Public: 4][Round1: 1 1][Round2: ]": {
+    "player": 0,
+    "action_probabilities": {
+      "Call": 0.873784,
+      "Raise": 0.126216
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 2][Money: 99 99][Public: 4][Round1: 1 1][Round2: 1]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.957254,
+      "Raise": 0.042746
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 6][Money: 99 95][Public: 4][Round1: 1 1][Round2: 1 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.995443,
+      "Call": 0.000543,
+      "Raise": 0.004015
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 4][Round1: 1 1][Round2: 1 2 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.980442,
+      "Call": 0.019558
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 6][Money: 95 99][Public: 4][Round1: 1 1][Round2: 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.987294,
+      "Call": 0.001115,
+      "Raise": 0.011591
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 4][Round1: 1 1][Round2: 2 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.994366,
+      "Call": 0.005634
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 2][Money: 99 99][Public: 5][Round1: 1 1][Round2: ]": {
+    "player": 0,
+    "action_probabilities": {
+      "Call": 0.873784,
+      "Raise": 0.126216
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 2][Money: 99 99][Public: 5][Round1: 1 1][Round2: 1]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.957254,
+      "Raise": 0.042746
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 6][Money: 99 95][Public: 5][Round1: 1 1][Round2: 1 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.995443,
+      "Call": 0.000543,
+      "Raise": 0.004015
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 5][Round1: 1 1][Round2: 1 2 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.980442,
+      "Call": 0.019558
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 6][Money: 95 99][Public: 5][Round1: 1 1][Round2: 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.987294,
+      "Call": 0.001115,
+      "Raise": 0.011591
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 5][Round1: 1 1][Round2: 2 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.994366,
+      "Call": 0.005634
+    }
+  },
+  "[Observer: 0][Private: 0][Round 1][Player: 0][Pot: 4][Money: 99 97][Round1: 1 2][Round2: ]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.94468,
+      "Call": 0.03968,
+      "Raise": 0.015641
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 6][Money: 97 97][Public: 2][Round1: 1 2 1][Round2: ]": {
+    "player": 0,
+    "action_probabilities": {
+      "Call": 0.312272,
+      "Raise": 0.687728
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 6][Money: 97 97][Public: 2][Round1: 1 2 1][Round2: 1]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.615256,
+      "Raise": 0.384744
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 10][Money: 97 93][Public: 2][Round1: 1 2 1][Round2: 1 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.905228,
+      "Call": 0.01276,
+      "Raise": 0.082013
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 18][Money: 89 93][Public: 2][Round1: 1 2 1][Round2: 1 2 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.993565,
+      "Call": 0.006435
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 10][Money: 93 97][Public: 2][Round1: 1 2 1][Round2: 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.993398,
+      "Call": 0.003301,
+      "Raise": 0.003301
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 18][Money: 93 89][Public: 2][Round1: 1 2 1][Round2: 2 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.991314,
+      "Call": 0.008686
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 6][Money: 97 97][Public: 3][Round1: 1 2 1][Round2: ]": {
+    "player": 0,
+    "action_probabilities": {
+      "Call": 0.312272,
+      "Raise": 0.687728
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 6][Money: 97 97][Public: 3][Round1: 1 2 1][Round2: 1]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.615256,
+      "Raise": 0.384744
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 10][Money: 97 93][Public: 3][Round1: 1 2 1][Round2: 1 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.905228,
+      "Call": 0.01276,
+      "Raise": 0.082013
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 18][Money: 89 93][Public: 3][Round1: 1 2 1][Round2: 1 2 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.993565,
+      "Call": 0.006435
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 10][Money: 93 97][Public: 3][Round1: 1 2 1][Round2: 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.993398,
+      "Call": 0.003301,
+      "Raise": 0.003301
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 18][Money: 93 89][Public: 3][Round1: 1 2 1][Round2: 2 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.991314,
+      "Call": 0.008686
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 6][Money: 97 97][Public: 4][Round1: 1 2 1][Round2: ]": {
+    "player": 0,
+    "action_probabilities": {
+      "Call": 0.941306,
+      "Raise": 0.058694
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 6][Money: 97 97][Public: 4][Round1: 1 2 1][Round2: 1]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.39985,
+      "Raise": 0.60015
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 10][Money: 97 93][Public: 4][Round1: 1 2 1][Round2: 1 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.975776,
+      "Call": 0.004231,
+      "Raise": 0.019993
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 18][Money: 89 93][Public: 4][Round1: 1 2 1][Round2: 1 2 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.995874,
+      "Call": 0.004126
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 10][Money: 93 97][Public: 4][Round1: 1 2 1][Round2: 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.879174,
+      "Call": 0.054013,
+      "Raise": 0.066813
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 18][Money: 93 89][Public: 4][Round1: 1 2 1][Round2: 2 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.898224,
+      "Call": 0.101776
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 6][Money: 97 97][Public: 5][Round1: 1 2 1][Round2: ]": {
+    "player": 0,
+    "action_probabilities": {
+      "Call": 0.941306,
+      "Raise": 0.058694
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 6][Money: 97 97][Public: 5][Round1: 1 2 1][Round2: 1]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.39985,
+      "Raise": 0.60015
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 10][Money: 97 93][Public: 5][Round1: 1 2 1][Round2: 1 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.975776,
+      "Call": 0.004231,
+      "Raise": 0.019993
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 18][Money: 89 93][Public: 5][Round1: 1 2 1][Round2: 1 2 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.995874,
+      "Call": 0.004126
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 10][Money: 93 97][Public: 5][Round1: 1 2 1][Round2: 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.879174,
+      "Call": 0.054013,
+      "Raise": 0.066813
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 18][Money: 93 89][Public: 5][Round1: 1 2 1][Round2: 2 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.898224,
+      "Call": 0.101776
+    }
+  },
+  "[Observer: 1][Private: 1][Round 1][Player: 1][Pot: 8][Money: 95 97][Round1: 1 2 2][Round2: ]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.007604,
+      "Call": 0.992396
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 10][Money: 95 95][Public: 2][Round1: 1 2 2 1][Round2: ]": {
+    "player": 0,
+    "action_probabilities": {
+      "Call": 0.319738,
+      "Raise": 0.680262
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 10][Money: 95 95][Public: 2][Round1: 1 2 2 1][Round2: 1]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.997505,
+      "Raise": 0.002495
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 2][Round1: 1 2 2 1][Round2: 1 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.731741,
+      "Call": 0.031598,
+      "Raise": 0.23666
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 22][Money: 87 91][Public: 2][Round1: 1 2 2 1][Round2: 1 2 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.5,
+      "Call": 0.5
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 2][Round1: 1 2 2 1][Round2: 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.954903,
+      "Call": 0.00523,
+      "Raise": 0.039867
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 22][Money: 91 87][Public: 2][Round1: 1 2 2 1][Round2: 2 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.977722,
+      "Call": 0.022278
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 10][Money: 95 95][Public: 3][Round1: 1 2 2 1][Round2: ]": {
+    "player": 0,
+    "action_probabilities": {
+      "Call": 0.319738,
+      "Raise": 0.680262
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 10][Money: 95 95][Public: 3][Round1: 1 2 2 1][Round2: 1]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.997505,
+      "Raise": 0.002495
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 3][Round1: 1 2 2 1][Round2: 1 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.731741,
+      "Call": 0.031598,
+      "Raise": 0.23666
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 22][Money: 87 91][Public: 3][Round1: 1 2 2 1][Round2: 1 2 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.5,
+      "Call": 0.5
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 3][Round1: 1 2 2 1][Round2: 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.954903,
+      "Call": 0.00523,
+      "Raise": 0.039867
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 22][Money: 91 87][Public: 3][Round1: 1 2 2 1][Round2: 2 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.977722,
+      "Call": 0.022278
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 10][Money: 95 95][Public: 4][Round1: 1 2 2 1][Round2: ]": {
+    "player": 0,
+    "action_probabilities": {
+      "Call": 0.095857,
+      "Raise": 0.904143
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 10][Money: 95 95][Public: 4][Round1: 1 2 2 1][Round2: 1]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.377286,
+      "Raise": 0.622714
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 4][Round1: 1 2 2 1][Round2: 1 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.105398,
+      "Call": 0.105398,
+      "Raise": 0.789204
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 22][Money: 87 91][Public: 4][Round1: 1 2 2 1][Round2: 1 2 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.997997,
+      "Call": 0.002003
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 4][Round1: 1 2 2 1][Round2: 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.749277,
+      "Call": 0.001663,
+      "Raise": 0.24906
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 22][Money: 91 87][Public: 4][Round1: 1 2 2 1][Round2: 2 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.983239,
+      "Call": 0.016761
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 10][Money: 95 95][Public: 5][Round1: 1 2 2 1][Round2: ]": {
+    "player": 0,
+    "action_probabilities": {
+      "Call": 0.095857,
+      "Raise": 0.904143
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 10][Money: 95 95][Public: 5][Round1: 1 2 2 1][Round2: 1]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.377286,
+      "Raise": 0.622714
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 5][Round1: 1 2 2 1][Round2: 1 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.105398,
+      "Call": 0.105398,
+      "Raise": 0.789204
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 22][Money: 87 91][Public: 5][Round1: 1 2 2 1][Round2: 1 2 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.997997,
+      "Call": 0.002003
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 5][Round1: 1 2 2 1][Round2: 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.749277,
+      "Call": 0.001663,
+      "Raise": 0.24906
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 22][Money: 91 87][Public: 5][Round1: 1 2 2 1][Round2: 2 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.983239,
+      "Call": 0.016761
+    }
+  },
+  "[Observer: 1][Private: 1][Round 1][Player: 1][Pot: 4][Money: 97 99][Round1: 2][Round2: ]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.749561,
+      "Call": 0.187784,
+      "Raise": 0.062655
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 6][Money: 97 97][Public: 2][Round1: 2 1][Round2: ]": {
+    "player": 0,
+    "action_probabilities": {
+      "Call": 0.43965,
+      "Raise": 0.56035
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 6][Money: 97 97][Public: 2][Round1: 2 1][Round2: 1]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.351395,
+      "Raise": 0.648605
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 10][Money: 97 93][Public: 2][Round1: 2 1][Round2: 1 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.791318,
+      "Call": 0.007828,
+      "Raise": 0.200854
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 18][Money: 89 93][Public: 2][Round1: 2 1][Round2: 1 2 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.993158,
+      "Call": 0.006842
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 10][Money: 93 97][Public: 2][Round1: 2 1][Round2: 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.988166,
+      "Call": 0.005917,
+      "Raise": 0.005917
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 18][Money: 93 89][Public: 2][Round1: 2 1][Round2: 2 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.990788,
+      "Call": 0.009212
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 6][Money: 97 97][Public: 3][Round1: 2 1][Round2: ]": {
+    "player": 0,
+    "action_probabilities": {
+      "Call": 0.43965,
+      "Raise": 0.56035
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 6][Money: 97 97][Public: 3][Round1: 2 1][Round2: 1]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.351395,
+      "Raise": 0.648605
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 10][Money: 97 93][Public: 3][Round1: 2 1][Round2: 1 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.791318,
+      "Call": 0.007828,
+      "Raise": 0.200854
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 18][Money: 89 93][Public: 3][Round1: 2 1][Round2: 1 2 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.993158,
+      "Call": 0.006842
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 10][Money: 93 97][Public: 3][Round1: 2 1][Round2: 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.988166,
+      "Call": 0.005917,
+      "Raise": 0.005917
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 18][Money: 93 89][Public: 3][Round1: 2 1][Round2: 2 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.990788,
+      "Call": 0.009212
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 6][Money: 97 97][Public: 4][Round1: 2 1][Round2: ]": {
+    "player": 0,
+    "action_probabilities": {
+      "Call": 0.24845,
+      "Raise": 0.75155
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 6][Money: 97 97][Public: 4][Round1: 2 1][Round2: 1]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.646424,
+      "Raise": 0.353576
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 10][Money: 97 93][Public: 4][Round1: 2 1][Round2: 1 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.645154,
+      "Call": 0.013852,
+      "Raise": 0.340994
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 18][Money: 89 93][Public: 4][Round1: 2 1][Round2: 1 2 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.987449,
+      "Call": 0.012551
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 10][Money: 93 97][Public: 4][Round1: 2 1][Round2: 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.795914,
+      "Call": 0.005917,
+      "Raise": 0.198169
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 18][Money: 93 89][Public: 4][Round1: 2 1][Round2: 2 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.993131,
+      "Call": 0.006869
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 6][Money: 97 97][Public: 5][Round1: 2 1][Round2: ]": {
+    "player": 0,
+    "action_probabilities": {
+      "Call": 0.24845,
+      "Raise": 0.75155
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 6][Money: 97 97][Public: 5][Round1: 2 1][Round2: 1]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.646424,
+      "Raise": 0.353576
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 10][Money: 97 93][Public: 5][Round1: 2 1][Round2: 1 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.645154,
+      "Call": 0.013852,
+      "Raise": 0.340994
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 18][Money: 89 93][Public: 5][Round1: 2 1][Round2: 1 2 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.987449,
+      "Call": 0.012551
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 10][Money: 93 97][Public: 5][Round1: 2 1][Round2: 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.795914,
+      "Call": 0.005917,
+      "Raise": 0.198169
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 18][Money: 93 89][Public: 5][Round1: 2 1][Round2: 2 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.993131,
+      "Call": 0.006869
+    }
+  },
+  "[Observer: 0][Private: 0][Round 1][Player: 0][Pot: 8][Money: 97 95][Round1: 2 2][Round2: ]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.04117,
+      "Call": 0.95883
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 10][Money: 95 95][Public: 2][Round1: 2 2 1][Round2: ]": {
+    "player": 0,
+    "action_probabilities": {
+      "Call": 0.829621,
+      "Raise": 0.170379
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 10][Money: 95 95][Public: 2][Round1: 2 2 1][Round2: 1]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.813301,
+      "Raise": 0.186699
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 2][Round1: 2 2 1][Round2: 1 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.896183,
+      "Call": 0.002405,
+      "Raise": 0.101412
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 22][Money: 87 91][Public: 2][Round1: 2 2 1][Round2: 1 2 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.92876,
+      "Call": 0.07124
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 2][Round1: 2 2 1][Round2: 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.616938,
+      "Call": 0.017734,
+      "Raise": 0.365328
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 22][Money: 91 87][Public: 2][Round1: 2 2 1][Round2: 2 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.9842,
+      "Call": 0.0158
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 10][Money: 95 95][Public: 3][Round1: 2 2 1][Round2: ]": {
+    "player": 0,
+    "action_probabilities": {
+      "Call": 0.829621,
+      "Raise": 0.170379
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 10][Money: 95 95][Public: 3][Round1: 2 2 1][Round2: 1]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.813301,
+      "Raise": 0.186699
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 3][Round1: 2 2 1][Round2: 1 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.896183,
+      "Call": 0.002405,
+      "Raise": 0.101412
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 22][Money: 87 91][Public: 3][Round1: 2 2 1][Round2: 1 2 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.92876,
+      "Call": 0.07124
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 3][Round1: 2 2 1][Round2: 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.616938,
+      "Call": 0.017734,
+      "Raise": 0.365328
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 22][Money: 91 87][Public: 3][Round1: 2 2 1][Round2: 2 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.9842,
+      "Call": 0.0158
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 10][Money: 95 95][Public: 4][Round1: 2 2 1][Round2: ]": {
+    "player": 0,
+    "action_probabilities": {
+      "Call": 0.714081,
+      "Raise": 0.285919
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 10][Money: 95 95][Public: 4][Round1: 2 2 1][Round2: 1]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.026601,
+      "Raise": 0.973399
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 4][Round1: 2 2 1][Round2: 1 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.879943,
+      "Call": 0.002513,
+      "Raise": 0.117544
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 22][Money: 87 91][Public: 4][Round1: 2 2 1][Round2: 1 2 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.986336,
+      "Call": 0.013664
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 4][Round1: 2 2 1][Round2: 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.765644,
+      "Call": 0.017734,
+      "Raise": 0.216622
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 22][Money: 91 87][Public: 4][Round1: 2 2 1][Round2: 2 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.990585,
+      "Call": 0.009415
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 10][Money: 95 95][Public: 5][Round1: 2 2 1][Round2: ]": {
+    "player": 0,
+    "action_probabilities": {
+      "Call": 0.714081,
+      "Raise": 0.285919
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 10][Money: 95 95][Public: 5][Round1: 2 2 1][Round2: 1]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.026601,
+      "Raise": 0.973399
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 5][Round1: 2 2 1][Round2: 1 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.879943,
+      "Call": 0.002513,
+      "Raise": 0.117544
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 22][Money: 87 91][Public: 5][Round1: 2 2 1][Round2: 1 2 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.986336,
+      "Call": 0.013664
+    }
+  },
+  "[Observer: 1][Private: 1][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 5][Round1: 2 2 1][Round2: 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.765644,
+      "Call": 0.017734,
+      "Raise": 0.216622
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 22][Money: 91 87][Public: 5][Round1: 2 2 1][Round2: 2 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.990585,
+      "Call": 0.009415
+    }
+  },
+  "[Observer: 1][Private: 2][Round 1][Player: 1][Pot: 2][Money: 99 99][Round1: 1][Round2: ]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.224988,
+      "Raise": 0.775012
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 2][Money: 99 99][Public: 1][Round1: 1 1][Round2: ]": {
+    "player": 0,
+    "action_probabilities": {
+      "Call": 0.888157,
+      "Raise": 0.111843
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 2][Money: 99 99][Public: 1][Round1: 1 1][Round2: 1]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.915124,
+      "Raise": 0.084876
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 6][Money: 99 95][Public: 1][Round1: 1 1][Round2: 1 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.000534,
+      "Call": 0.285791,
+      "Raise": 0.713676
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 1][Round1: 1 1][Round2: 1 2 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.967271,
+      "Call": 0.032729
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 6][Money: 95 99][Public: 1][Round1: 1 1][Round2: 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.992592,
+      "Call": 0.003704,
+      "Raise": 0.003704
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 1][Round1: 1 1][Round2: 2 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.006358,
+      "Call": 0.993642
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 2][Money: 99 99][Public: 3][Round1: 1 1][Round2: 1]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.005556,
+      "Raise": 0.994444
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 3][Round1: 1 1][Round2: 1 2 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.002793,
+      "Call": 0.997207
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 6][Money: 95 99][Public: 3][Round1: 1 1][Round2: 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.011112,
+      "Call": 0.279499,
+      "Raise": 0.709389
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 2][Money: 99 99][Public: 4][Round1: 1 1][Round2: 1]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.910279,
+      "Raise": 0.089721
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 4][Round1: 1 1][Round2: 1 2 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.030962,
+      "Call": 0.969038
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 6][Money: 95 99][Public: 4][Round1: 1 1][Round2: 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.372517,
+      "Call": 0.587253,
+      "Raise": 0.04023
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 2][Money: 99 99][Public: 5][Round1: 1 1][Round2: 1]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.910279,
+      "Raise": 0.089721
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 5][Round1: 1 1][Round2: 1 2 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.030962,
+      "Call": 0.969038
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 6][Money: 95 99][Public: 5][Round1: 1 1][Round2: 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.372517,
+      "Call": 0.587253,
+      "Raise": 0.04023
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 6][Money: 97 97][Public: 1][Round1: 1 2 1][Round2: ]": {
+    "player": 0,
+    "action_probabilities": {
+      "Call": 0.100974,
+      "Raise": 0.899026
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 6][Money: 97 97][Public: 1][Round1: 1 2 1][Round2: 1]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.787737,
+      "Raise": 0.212263
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 10][Money: 97 93][Public: 1][Round1: 1 2 1][Round2: 1 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.03944,
+      "Call": 0.03944,
+      "Raise": 0.92112
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 18][Money: 89 93][Public: 1][Round1: 1 2 1][Round2: 1 2 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.996201,
+      "Call": 0.003799
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 10][Money: 93 97][Public: 1][Round1: 1 2 1][Round2: 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.989687,
+      "Call": 0.003809,
+      "Raise": 0.006504
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 18][Money: 93 89][Public: 1][Round1: 1 2 1][Round2: 2 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.006645,
+      "Call": 0.993355
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 6][Money: 97 97][Public: 3][Round1: 1 2 1][Round2: 1]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.004493,
+      "Raise": 0.995507
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 18][Money: 89 93][Public: 3][Round1: 1 2 1][Round2: 1 2 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.00081,
+      "Call": 0.99919
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 10][Money: 93 97][Public: 3][Round1: 1 2 1][Round2: 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.003321,
+      "Call": 0.28329,
+      "Raise": 0.71339
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 6][Money: 97 97][Public: 4][Round1: 1 2 1][Round2: 1]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.541131,
+      "Raise": 0.458869
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 18][Money: 89 93][Public: 4][Round1: 1 2 1][Round2: 1 2 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.486562,
+      "Call": 0.513438
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 10][Money: 93 97][Public: 4][Round1: 1 2 1][Round2: 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.411629,
+      "Call": 0.486319,
+      "Raise": 0.102052
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 6][Money: 97 97][Public: 5][Round1: 1 2 1][Round2: 1]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.541131,
+      "Raise": 0.458869
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 18][Money: 89 93][Public: 5][Round1: 1 2 1][Round2: 1 2 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.486562,
+      "Call": 0.513438
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 10][Money: 93 97][Public: 5][Round1: 1 2 1][Round2: 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.411629,
+      "Call": 0.486319,
+      "Raise": 0.102052
+    }
+  },
+  "[Observer: 1][Private: 2][Round 1][Player: 1][Pot: 8][Money: 95 97][Round1: 1 2 2][Round2: ]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.001613,
+      "Call": 0.998387
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 10][Money: 95 95][Public: 1][Round1: 1 2 2 1][Round2: ]": {
+    "player": 0,
+    "action_probabilities": {
+      "Call": 0.254172,
+      "Raise": 0.745828
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 10][Money: 95 95][Public: 1][Round1: 1 2 2 1][Round2: 1]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.997138,
+      "Raise": 0.002862
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 1][Round1: 1 2 2 1][Round2: 1 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.039749,
+      "Call": 0.039749,
+      "Raise": 0.920501
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 22][Money: 87 91][Public: 1][Round1: 1 2 2 1][Round2: 1 2 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.5,
+      "Call": 0.5
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 1][Round1: 1 2 2 1][Round2: 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.998923,
+      "Call": 0.000538,
+      "Raise": 0.000538
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 22][Money: 91 87][Public: 1][Round1: 1 2 2 1][Round2: 2 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.020319,
+      "Call": 0.979681
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 10][Money: 95 95][Public: 3][Round1: 1 2 2 1][Round2: 1]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.006185,
+      "Raise": 0.993815
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 22][Money: 87 91][Public: 3][Round1: 1 2 2 1][Round2: 1 2 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.00144,
+      "Call": 0.99856
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 3][Round1: 1 2 2 1][Round2: 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.000538,
+      "Call": 0.403114,
+      "Raise": 0.596347
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 10][Money: 95 95][Public: 4][Round1: 1 2 2 1][Round2: 1]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.884917,
+      "Raise": 0.115083
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 22][Money: 87 91][Public: 4][Round1: 1 2 2 1][Round2: 1 2 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.012434,
+      "Call": 0.987566
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 4][Round1: 1 2 2 1][Round2: 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.586491,
+      "Call": 0.384119,
+      "Raise": 0.02939
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 10][Money: 95 95][Public: 5][Round1: 1 2 2 1][Round2: 1]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.884917,
+      "Raise": 0.115083
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 22][Money: 87 91][Public: 5][Round1: 1 2 2 1][Round2: 1 2 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.012434,
+      "Call": 0.987566
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 5][Round1: 1 2 2 1][Round2: 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.586491,
+      "Call": 0.384119,
+      "Raise": 0.02939
+    }
+  },
+  "[Observer: 1][Private: 2][Round 1][Player: 1][Pot: 4][Money: 97 99][Round1: 2][Round2: ]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.057012,
+      "Call": 0.618195,
+      "Raise": 0.324793
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 6][Money: 97 97][Public: 1][Round1: 2 1][Round2: ]": {
+    "player": 0,
+    "action_probabilities": {
+      "Call": 0.543961,
+      "Raise": 0.456039
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 6][Money: 97 97][Public: 1][Round1: 2 1][Round2: 1]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.9833,
+      "Raise": 0.0167
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 10][Money: 97 93][Public: 1][Round1: 2 1][Round2: 1 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.006327,
+      "Call": 0.006327,
+      "Raise": 0.987347
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 18][Money: 89 93][Public: 1][Round1: 2 1][Round2: 1 2 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.91928,
+      "Call": 0.08072
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 10][Money: 93 97][Public: 1][Round1: 2 1][Round2: 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.996405,
+      "Call": 0.001797,
+      "Raise": 0.001797
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 18][Money: 93 89][Public: 1][Round1: 2 1][Round2: 2 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.01132,
+      "Call": 0.98868
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 6][Money: 97 97][Public: 3][Round1: 2 1][Round2: 1]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.003119,
+      "Raise": 0.996881
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 18][Money: 89 93][Public: 3][Round1: 2 1][Round2: 1 2 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.001352,
+      "Call": 0.998648
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 10][Money: 93 97][Public: 3][Round1: 2 1][Round2: 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.001797,
+      "Call": 0.002606,
+      "Raise": 0.995597
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 6][Money: 97 97][Public: 4][Round1: 2 1][Round2: 1]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.860943,
+      "Raise": 0.139057
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 18][Money: 89 93][Public: 4][Round1: 2 1][Round2: 1 2 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.009694,
+      "Call": 0.990306
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 10][Money: 93 97][Public: 4][Round1: 2 1][Round2: 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.661224,
+      "Call": 0.33241,
+      "Raise": 0.006366
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 6][Money: 97 97][Public: 5][Round1: 2 1][Round2: 1]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.860943,
+      "Raise": 0.139057
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 18][Money: 89 93][Public: 5][Round1: 2 1][Round2: 1 2 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.009694,
+      "Call": 0.990306
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 10][Money: 93 97][Public: 5][Round1: 2 1][Round2: 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.661224,
+      "Call": 0.33241,
+      "Raise": 0.006366
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 10][Money: 95 95][Public: 1][Round1: 2 2 1][Round2: ]": {
+    "player": 0,
+    "action_probabilities": {
+      "Call": 0.13198,
+      "Raise": 0.86802
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 10][Money: 95 95][Public: 1][Round1: 2 2 1][Round2: 1]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.991962,
+      "Raise": 0.008038
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 14][Money: 95 91][Public: 1][Round1: 2 2 1][Round2: 1 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.013598,
+      "Call": 0.013598,
+      "Raise": 0.972805
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 22][Money: 87 91][Public: 1][Round1: 2 2 1][Round2: 1 2 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.3192,
+      "Call": 0.6808
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 1][Round1: 2 2 1][Round2: 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.993158,
+      "Call": 0.003421,
+      "Raise": 0.003421
+    }
+  },
+  "[Observer: 0][Private: 0][Round 2][Player: 0][Pot: 22][Money: 91 87][Public: 1][Round1: 2 2 1][Round2: 2 2]": {
+    "player": 0,
+    "action_probabilities": {
+      "Fold": 0.003101,
+      "Call": 0.996899
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 10][Money: 95 95][Public: 3][Round1: 2 2 1][Round2: 1]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.006781,
+      "Raise": 0.993219
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 22][Money: 87 91][Public: 3][Round1: 2 2 1][Round2: 1 2 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.002583,
+      "Call": 0.997417
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 14][Money: 91 95][Public: 3][Round1: 2 2 1][Round2: 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.003421,
+      "Call": 0.003796,
+      "Raise": 0.992783
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 10][Money: 95 95][Public: 4][Round1: 2 2 1][Round2: 1]": {
+    "player": 1,
+    "action_probabilities": {
+      "Call": 0.563032,
+      "Raise": 0.436968
+    }
+  },
+  "[Observer: 1][Private: 2][Round 2][Player: 1][Pot: 22][Money: 87 91][Public: 4][Round1: 2 2 1][Round2: 1 2 2]": {
+    "player": 1,
+    "action_probabilities": {
+      "Fold": 0.842875,
+      "Call": 0.157125
+    }
+  }
+}

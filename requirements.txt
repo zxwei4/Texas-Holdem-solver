@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+tqdm
+pytest
+streamlit
+rlcard
+torch
+open_spiel

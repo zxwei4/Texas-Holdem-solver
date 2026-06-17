@@ -1,0 +1,50 @@
+{
+  "J|": {
+    "pass/check/fold": 0.7846,
+    "bet/call": 0.2154
+  },
+  "J|b": {
+    "pass/check/fold": 1.0,
+    "bet/call": 0.0001
+  },
+  "J|p": {
+    "pass/check/fold": 0.6571,
+    "bet/call": 0.3429
+  },
+  "J|pb": {
+    "pass/check/fold": 1.0,
+    "bet/call": 0.0
+  },
+  "K|": {
+    "pass/check/fold": 0.3321,
+    "bet/call": 0.6679
+  },
+  "K|b": {
+    "pass/check/fold": 0.0001,
+    "bet/call": 1.0
+  },
+  "K|p": {
+    "pass/check/fold": 0.0002,
+    "bet/call": 0.9998
+  },
+  "K|pb": {
+    "pass/check/fold": 0.0001,
+    "bet/call": 0.9999
+  },
+  "Q|": {
+    "pass/check/fold": 0.9998,
+    "bet/call": 0.0002
+  },
+  "Q|b": {
+    "pass/check/fold": 0.6643,
+    "bet/call": 0.3357
+  },
+  "Q|p": {
+    "pass/check/fold": 0.9996,
+    "bet/call": 0.0004
+  },
+  "Q|pb": {
+    "pass/check/fold": 0.4432,
+    "bet/call": 0.5568
+  }
+}

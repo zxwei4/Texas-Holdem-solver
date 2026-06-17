@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-06-17T15:46:52.470706",
+  "game": "no-limit-holdem",
+  "model_path": "experiments/simplified_holdem_nfsp/nfsp_player0_model.pth",
+  "num_games": 500,
+  "seed": 42,
+  "agent_seat": 0,
+  "avg_payoffs": {
+    "player_0": -3.052,
+    "player_1": 3.052
+  },
+  "trained_agent_avg_payoff": -3.052,
+  "opponent": "RandomAgent"
+}

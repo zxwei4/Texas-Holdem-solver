@@ -1,0 +1,194 @@
+{
+  "num_hands": 100,
+  "total_payoffs": [
+    -97.0,
+    97.0
+  ],
+  "avg_payoffs": [
+    -0.97,
+    0.97
+  ],
+  "sample_hands": [
+    {
+      "hand_id": 1,
+      "payoffs": [
+        8.0,
+        -8.0
+      ],
+      "perfect_information": {
+        "chips": [
+          "100",
+          "8"
+        ],
+        "public_card": [
+          "C4",
+          "DQ",
+          "S5",
+          "SA",
+          "S6"
+        ],
+        "hand_cards": [
+          [
+            "CT",
+            "S7"
+          ],
+          [
+            "HQ",
+            "SJ"
+          ]
+        ],
+        "current_player": 0,
+        "legal_actions": [
+          "Action.FOLD",
+          "Action.CHECK_CALL",
+          "Action.ALL_IN"
+        ]
+      }
+    },
+    {
+      "hand_id": 2,
+      "payoffs": [
+        -4.0,
+        4.0
+      ],
+      "perfect_information": {
+        "chips": [
+          "4",
+          100
+        ],
+        "public_card": [
+          "HQ",
+          "D2",
+          "C3",
+          "SQ",
+          "C2"
+        ],
+        "hand_cards": [
+          [
+            "S5",
+            "DT"
+          ],
+          [
+            "CJ",
+            "S3"
+          ]
+        ],
+        "current_player": 0,
+        "legal_actions": [
+          "Action.FOLD",
+          "Action.CHECK_CALL",
+          "Action.RAISE_HALF_POT",
+          "Action.ALL_IN"
+        ]
+      }
+    },
+    {
+      "hand_id": 3,
+      "payoffs": [
+        -100.0,
+        100.0
+      ],
+      "perfect_information": {
+        "chips": [
+          "100",
+          "100"
+        ],
+        "public_card": [
+          "D5",
+          "C2",
+          "S7",
+          "H6",
+          "S5"
+        ],
+        "hand_cards": [
+          [
+            "C4",
+            "HQ"
+          ],
+          [
+            "HA",
+            "HJ"
+          ]
+        ],
+        "current_player": 0,
+        "legal_actions": [
+          "Action.FOLD",
+          "Action.CHECK_CALL",
+          "Action.ALL_IN"
+        ]
+      }
+    },
+    {
+      "hand_id": 4,
+      "payoffs": [
+        -100.0,
+        100.0
+      ],
+      "perfect_information": {
+        "chips": [
+          100,
+          100
+        ],
+        "public_card": [
+          "DQ",
+          "H9",
+          "HQ",
+          "HJ",
+          "C7"
+        ],
+        "hand_cards": [
+          [
+            "C6",
+            "C4"
+          ],
+          [
+            "CQ",
+            "S6"
+          ]
+        ],
+        "current_player": 0,
+        "legal_actions": [
+          "Action.FOLD",
+          "Action.CHECK_CALL",
+          "Action.ALL_IN"
+        ]
+      }
+    },
+    {
+      "hand_id": 5,
+      "payoffs": [
+        -100.0,
+        100.0
+      ],
+      "perfect_information": {
+        "chips": [
+          "100",
+          100
+        ],
+        "public_card": [
+          "C5",
+          "C4",
+          "SJ",
+          "DA",
+          "DT"
+        ],
+        "hand_cards": [
+          [
+            "D8",
+            "CJ"
+          ],
+          [
+            "D7",
+            "SA"
+          ]
+        ],
+        "current_player": 0,
+        "legal_actions": [
+          "Action.FOLD",
+          "Action.CHECK_CALL",
+          "Action.ALL_IN"
+        ]
+      }
+    }
+  ]
+}
